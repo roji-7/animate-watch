@@ -1,0 +1,65 @@
+/* Apple-stye scroll animation base CSS */
+:root {
+  --forest-green: #0A2E1F;
+  --emerald-green: #00A859;
+  --charcoal-black: #050505;
+  --charcoal-dark: #121212;
+  --charcoal-grey: #1E1E1E;
+  --slate-grey: #2A2A2A;
+  --brushed-silver: #D1D5DB;
+  --metallic-silver: #F3F4F6;
+  --pure-white: #FFFFFF;
+  --font-primary: 'Montserrat', sans-serif;
+  --font-display: 'Rajdhani', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: var(--charcoal-black);
+  color: var(--metallic-silver);
+  font-family: var(--font-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.05em;
+  color: var(--pure-white);
+}
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Button Component */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  border: none;
+  background-color: var(--emerald-green);
+  color: var(--charcoal-black);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Component specifics handled by inline styles or modules for this setup */
